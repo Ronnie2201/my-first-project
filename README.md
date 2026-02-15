@@ -1,2 +1,2 @@
 # my-first-project
-a begginer friendly use of the github
+This is my first project in github.
